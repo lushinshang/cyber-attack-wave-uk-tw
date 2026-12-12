@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img">
+<title>response：盤點與準備</title>
+<desc>以箭頭呈現盤點與準備、監控與偵測、隔離與通報、備份還原、服務恢復、檢討與改善之間的關係；圖為本文歸納。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a14c36"/></marker></defs>
+<rect width="800" height="450" rx="18" fill="#f5f0e8"/>
+<path d="M 194.5 95 H 267.5 V 95 H 340.5" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 459.5 95 H 532.5 V 95 H 605.5" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 665 119 V 217.0 H 665 V 315" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 610.0 340 H 532.5 V 340 H 455.0" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 345.0 340 H 269.75 V 340 H 194.5" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 135 316 V 218.0 H 135 V 120" fill="none" stroke="#a14c36" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="75.5" y="71" width="119" height="48" rx="12" fill="#dceae8"/>
+<text x="135" y="95" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">盤點與準備</text>
+<rect x="340.5" y="71" width="119" height="48" rx="12" fill="#e6dfcf"/>
+<text x="400" y="95" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">監控與偵測</text>
+<rect x="605.5" y="71" width="119" height="48" rx="12" fill="#f0ddcf"/>
+<text x="665" y="95" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">隔離與通報</text>
+<rect x="610.0" y="316" width="110" height="48" rx="12" fill="#dceae8"/>
+<text x="665" y="340" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">備份還原</text>
+<rect x="345.0" y="316" width="110" height="48" rx="12" fill="#e6dfcf"/>
+<text x="400" y="340" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">服務恢復</text>
+<rect x="75.5" y="316" width="119" height="48" rx="12" fill="#f0ddcf"/>
+<text x="135" y="340" text-anchor="middle" dominant-baseline="central" font-size="19" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#1e383a">檢討與改善</text>
+</svg>
